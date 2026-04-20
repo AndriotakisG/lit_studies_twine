@@ -1,0 +1,690 @@
+:: StoryTitle
+ENG2050_Twine_Intro
+
+
+:: StoryData
+{
+  "ifid": "0920A7C3-5CE2-4E8C-82B1-AAEF291C7672",
+  "format": "Harlowe",
+  "format-version": "3.3.8",
+  "start": "Introduction",
+  "zoom": 1
+}
+
+
+:: Adding Borders {"position":"1300,600","size":"100,100"}
+(b4r:"dashed")+(b4r-colour:white)[Maybe you want to use a border to segment off a selection of text. The border tool gives us that ability, with several different options for customization!]
+
+To insert a border, select the border tool from the tool bar within the passage window. It is the square located to the right of the color tool. 
+
+(b4r:"dashed","dotted")+(b4r-size:1.5)+(b4r-colour:lime,green)[The tool lets you select your style, size, and color for the top, right, bottom, and left segments of the border, giving you the freedom to construct your border however you'd like.] 
+
+In addition, there are three options at the bottom of the tool menu for how to apply the border. Try playing around with these options to see how they affect the size and look of the border.
+
+''Now, let's return to the previous passage:''
+
+[[Basic Text Customization]] 
+
+
+
+
+
+
+:: Adding Color {"position":"1300,800","size":"100,100"}
+Sometimes, we might want to use color to (text-colour:red)[draw the reader's attention] to a specific (text-colour:cyan)[word] or (text-colour:cyan)[set of words].
+
+To do this, go up to the (text-colour:green)[tool bar] within the (text-colour:green)[passage window]  and select the multi-colored circle.
+
+Under the "(text-colour:green)[Text Colour]" option, select "(text-colour:green)[Flat Colour]" and a range of color options will appear. Select one you like and hit (text-colour:blue)[Add].
+
+You will see a newly placed set of parentheses defining the color, followed by single brackets that reads "(text-colour:green)[Your Text Here]". Type your text within the brackets and the user will see that text as the selected color.
+
+As you might have noticed, there were some other options within the tool. These let you customize how much text is colored, as well as how to change the (bg:green)[background color of the text.] with either a solid background or (bg:(gradient: 0, 0,#ffffff,0.5,#80e619,1,#ffffff))[a gradient].
+
+
+''Once you are done exploring text color options, let's return to the previous passage:''
+
+[[Basic Text Customization]]
+
+
+:: Advanced Customization [Adv-Cust] {"position":"1500,600","size":"100,100"}
+Huh? The background is now a new color!
+
+<img src="https://pngfre.com/wp-content/uploads/question-mark-42-300x300.png" alt="question">
+
+//And is that an image?//
+
+''Let's take the time to understand how we can do these things, and more:''
+
+[[Images/HTML]]
+
+[[Background Color/CSS]]
+
+[[An Introduction to Macros]]
+
+''If you want to review text customization, click here:''
+
+[[Basic Text Customization]] 
+
+''When you are done, let's wrap up our lesson!''
+
+[[What we have learned]]
+
+
+:: Aligning and Rotating Text {"position":"1300,200","size":"100,100"}
+(align:"=><=")+(box:"X")[Maybe we want to align the text in a certain way.]
+
+The align tool, located two two icons over from the rotate tool (we'll get to that momentarily) will allow you to customize text alignment. 
+
+''When you select the tool, you will have the options to select:''
+
+
+* Placement: Where on the page the text is cenered
+
+* Width: Amount of text on one line
+
+* Alignment: The type of alignment you want
+
+''The alignment types are as follows:''
+
+
+(align:"<==")[Left]
+
+(align:"=><=")+(box:"X")[Center]
+
+(align:"<==>")+(box:"X")[Justify]
+
+(align:"==>")[Right]
+
+
+In addition, we can also (text-rotate-z:22)[rotate text] using the rotate tool.
+
+The rotate tool can be found in the tool bar, represented by the (text-rotate-z:331)[R] icon.
+
+''There are three types of rotations:''
+
+
+(text-rotate-x:184)[X-Axis rotation]
+
+(text-rotate-y:184)[Y-Axis rotation]
+
+(text-rotate-z:24)[Z-Axis rotation]
+
+
+''Now that we know how to align and rotate text, let's return to the previous passage:''
+
+[[Basic Text Customization]] 
+
+
+
+
+
+
+:: An Introduction to Macros [Adv-Cust] {"position":"1600,1000","size":"100,100"}
+Well...
+
+(if:visits is 1)[
+
+(after:5s)[I guess it is time...]
+
+(after:10s)[that we should talk about...]
+
+(after:15s)[macros.]
+
+]
+
+(if:visits >= 2)[I won't make you sit through that again! Let's learn about macros!]
+
+
+(if:visits is 1)[
+
+(after:16s)[
+
+Macros allow us to utilize programming logic to further customize our stories. The easiest way to start exploring macros is to go to the toolbar within the passage window and click on "''&#40;Macro:&#41;''" 
+
+''Let's explore some of these options:''
+
+[[Link...]]
+
+[[If...]]
+
+[[Input...]]
+
+[[Hook...]]
+
+[[Value...]]
+
+
+]
+
+]
+
+(if:visits >= 2)[
+
+Macros allow us to utilize programming logic to further customize our stories. The easiest way to start exploring macros is to go to the toolbar within the passage window and click on "''&#40;Macro:&#41;''" 
+
+''Let's explore some of these options:''
+
+[[Link...]]
+
+[[If...]]
+
+[[Input...]]
+
+[[Hook...]]
+
+[[Value...]]
+
+]
+
+(if:visits is 1)[
+
+(after:16s)[
+''Once you are done, let's return to the previous passage:''
+
+[[Advanced Customization]] 
+
+]
+
+]
+
+(if:visits >= 2)[
+
+''Once you are done, let's return to the previous passage:''
+
+[[Advanced Customization]] 
+
+]
+
+
+
+
+:: Background Color/CSS [Adv-Cust] {"position":"1700,800","size":"100,100"}
+In order to fully take control of our passages, we need not just HTML, but also ''C''ascading ''S''tyle ''S''heets, or CSS!
+
+When trying to customize a passage with CSS, our first step is to tag the passage. Look at the top of the passage window, and select "''+ Tag''". From here, enter the name of your new tag, or select a previously existing tag, and then click "+ Add".
+
+Now that the passage is tagged, we can begin to customize it with CSS. Look to the top of the Twine editor and select "''Story''". Next, select "''# Stylesheet''" from the toolbar. 
+
+''To begin customizing our story, type the following into the Story Stylesheet window:''
+
+tw-story&#91;tags~="Tag Name"&#93; &#123;
+
+&#125;
+
+
+''Customizing Background Color:''
+
+The following code will change the background color for all passages with the assigned tag.
+
+tw-story&#91;tags~="Tag Name"&#93; &#123;
+
+        backgound-color: ColorofChoice;
+
+&#125;
+
+Here, ''ColorofChoice'' can be any CSS accepted color name or a hexidecimal color value. Lists of both of these kinds of values can be easily found online.
+
+
+''Customizing Passage Text Color:''
+
+We have already covered how to change text color, but if you wanted a simpler way to apply a single color to all text within a passage, you can use the following code.
+
+tw-story&#91;tags~="Tag Name"&#93; &#123;
+
+        color: ColorofChoice;
+
+&#125;
+
+This will apply your selected color to all text within the passage. If you wish to change the color of a select amount of text, use the techique covered in the "Adding Color" passage.
+
+There are many more things you can customize using CSS. Try to challenge yourself by discovering these things.
+
+''For now, let's return to the previous passage:''
+
+[[Advanced Customization]] 
+
+
+:: Basic Text Customization {"position":"1000,400","size":"100,100"}
+In order to make this experience more interesting for the user, we want to be able to add some style to our text. Luckily, Twine comes with a number of built in tools to help us do just that!
+
+''Here are some of those tools:''
+
+[[Text Styles]]
+[[Adding Color]]
+[[Adding Borders]]
+[[Aligning and Rotating Text]]
+
+If you are reading this not in the editor, and you have returned here after exploring at least one tool, you may notice that the options you've selected above are now a different color. This tells the reader that they have selected that option before. This can be useful when presenting the reader with split story options, but we will cover that in a later lesson.
+
+''When you are done exploring the text tools, let's move on:''
+
+[[The Next Steps]]
+
+(if:(history: where its name contains "Advanced Customization")'s length >= 1)[
+
+Hi! Welcome back! If you are reading this, then you have already made it to Advanced Customization! If you have read the Introduction to Macros passage, you should understand why this text wasn't here before. If not, I encourage you to give that passage a look.
+
+''If you want to return to Advanced Customization, click here:''
+
+[[Advanced Customization]] 
+
+]
+
+
+:: Create passages [Adv-Cust] {"position":"1900,800","size":"100,100"}
+Wait! No! I was just trying to make a statement! Please, go back and finish the ending!
+
+[[What we have learned]] 
+
+
+:: Hook... [Adv-Cust] {"position":"1700,1200","size":"100,100"}
+(if: $hook_click is true)[Great job! You found what has changed from that checkbox!]
+(else:)[ If you have been following along with the code, you have probably already seen hooks]
+
+A hook is &#91;text surrounded by two brackets&#93;. 
+
+Hooks are often used alongside other macros and text-altering tools to apply the desired affects to the text.
+
+Look throughout the story's passages to see examples of how hooks are used!
+
+''Now, let's return to the previous passage:''
+
+[[An Introduction to Macros]]
+
+
+:: If... [Adv-Cust] {"position":"1500,1200","size":"100,100"}
+(if:visits is 1)[ It is time for us to talk about If statements.
+
+]
+
+(else:)[ So, you want to review If statements?
+
+]
+
+An If statement allows us to create ''conditionals''. Conditionals refer to options the code makes based on defined criteria, such as the number of times a passage has been visited, if a link has been clicked or not, and how long the reader has spent on a passage.
+
+(after:15s)[See? This text wasn't here until 15 seconds have passed!]
+
+(if:visits is 1)[ Who knows? Maybe certain passages will change if you visit them again?
+
+]
+
+(else:)[ See? The text here did change after visiting the passage again!
+
+]
+
+While the tool is labeled "If...", conditionals consist of more than just "if" statements. Additional statements, such as "else", "after", and "unless" are also available for further customization. Try exploring some of these options!
+
+[[An Introduction to Macros]] 
+
+
+:: Images/HTML [Adv-Cust] {"position":"1700,400","size":"100,100"}
+''HTML! The language of the internet!''
+
+<img src="https://cdn-icons-png.flaticon.com/512/2721/2721267.png" alt="html">
+
+''H''yper''t''ext ''M''arkup ''L''anguage, or HTML, is one of the three main coding langauages used to build webpages (the other two being CSS and JavaScript), and are also the langauges that power Twine!
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Twine_vector_logo.svg/1200px-Twine_vector_logo.svg.png" alt="twine" width="400" height="500">
+
+To add an image into your twine story, you simply add the HTML code for embedding an image into your passage! ''The format looks like this:''
+
+&lt;img scr="image-url" alt="Description of Image"&gt;
+
+Getting the image url is different depending on if your image is located on the internet or located locally on your device. For now, let's stick to images that are uploaded online.
+
+''Here is how you get the image url:''
+
+1. Right-click the image (or hold down on the image if you are on a smart device)
+
+2. Select "Copy Image Address"
+
+3. Paste the address into your image code
+
+You can also alter the properties of your image using additional parameters within the code. 
+
+
+''Changing Image Position:''
+
+To change the position of your image, you can alter utilize the style parameter. Here is what the code looks like.
+
+&lt;img scr="image-url" alt="Description of Image" style="position:relative;left | right | center | top | middle | bottom:Numberpx "&gt;
+
+Let's break this down. Within style, we want to ''position'' the image ''relative'' to the ''given direction'' by the specified number of ''pixels''.
+
+As an example, this is an image positioned 400 pixels from the left.
+
+&lt;img scr="image-url" alt="Description of Image" style="position:relative;left:400px;"&gt;
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Twine_vector_logo.svg/1200px-Twine_vector_logo.svg.png" alt="html" width="400" height="500" style="position:relative;left:400px;">
+
+
+''Changing Image Size:''
+
+You can also use HTML code to alter the size of the image. You may do such using this syntax.
+
+&lt;img scr="image-url" alt="Description of Image" width="Number" height="Number";"&gt;
+
+It's as simple as specifying the width and height of the image in pixels!
+
+For example, let's increase our Twine logo to a width of 600 and a height of 700.
+
+&lt;img scr="image-url" alt="Description of Image" width="600" height="700";"&gt;
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Twine_vector_logo.svg/1200px-Twine_vector_logo.svg.png" alt="twine" width="600" height="700">
+
+There are a number of other ways you can alter images using HTML. Try to challenge yourself by learning these techniques.
+
+''Now, let's return to the previous passage:''
+
+[[Advanced Customization]] 
+
+
+
+
+
+
+
+
+
+
+
+
+
+:: Input... [Adv-Cust] {"position":"1600,1400","size":"100,100"}
+So, do you think you understand inputs?
+
+(input-box:2bind $input_tutorial,"=XX=","Enter Yes or No")
+
+[[Submit]]
+
+
+
+
+:: Introduction {"position":"800,400","size":"100,100"}
+Welcome to our Twine tutorial!
+
+This "story" will be used to help us get familiar with the basic tools of Twine, and will be shared with everyone for the first class, but for now, try to follow along.
+
+Now, in order to add to our first story, we must create a new passage! There are two ways that you can do this.
+
+''1. Using the toolbar:''
+
+1. Select the passage tab at the top of the screen
+
+2. Click "+ New" from the toolbar
+
+3. Double click on the new passage to begin editing the new passage
+
+
+''2. Typing a passage name within double brackets:''
+
+[[Our First Passage]]
+
+
+:: Let's see what happens [Adv-Cust] {"position":"1900,1600","size":"100,100"}
+(if:$hook_click is true)[...
+...
+
+Is something supposed to happen?
+
+Maybe something somewhere else in the story is different now. Try looking around to see if you can figure it out.
+
+[[An Introduction to Macros]] 
+
+]
+(else:)[ Hey! You didn't click the box. Please go back and do such.
+
+[[Value...]] 
+
+]
+
+
+:: Link... [Adv-Cust] {"position":"1300,1400","size":"100,100"}
+The ''Link'' macro allows us to create (link-reveal:"Hypertext")[
+
+Hypertext is text that when clicked will lead the reader to some new information. In this example, the hypertext caused new information to appear!
+
+(seq-link:"Isn't that neat?","Isn't that cool?","Isn't that awesome?","Isn't that nifty?","Isn't this repetitive?","Isn't this joke getting old?","Congratulations! You made it to the end of this example! You can also use hypertext to iterate through a list of different options.")
+
+(more:)[(cycling-link:"But it doesn't have to end!","It can keep going!","Going and going!","Never to stop!","Cycling through the list...","forever and ever.","It may seem practical for it to end...")
+
+[[Hypertext can also be used to change passages!->An Introduction to Macros]]
+
+]
+
+]
+
+
+:: Our First Passage {"position":"900,600","size":"100,100"}
+This is our first added passage.
+
+Twine stories exist as a series of connected passages. On the "blueprint" screen, you can drag around your passages to order them. This will become more useful as you begin to create more passages. 
+
+Also, at any point if you want to test your story from the user's perspective, you have a couple of options:
+
+1. Select a passage, then from the "Passage" tab at the top, select "Test From Here"
+
+2. From the "Build" tab at the top, select "Test"
+
+A basic passage consists of text. Typing into the passages is as easy as clicking into the white space and beinging to type, but there are also ways we can customize the text and background to make our passages more interesting.
+
+''Let's learn some of the tools at our disposal:''
+
+[[Basic Text Customization]]
+
+
+:: Submit [Adv-Cust] {"position":"1600,1600","size":"100,100"}
+(if:$input_tutorial is "Yes"or"yes")[
+Great! Then let's return to the previous passage!
+
+[[An Introduction to Macros]]
+
+]
+
+(else-if: $input_tutorial is "No"or"no")[
+Very well, let's learn about input macros!
+
+As you saw, adding an input macro will prompt the reader to give a reponse. This reponse can be tied to a variable, allowing the input to be used within the story, such as deciding what text to display!
+
+If that makes sense, type "Avocado"
+
+(force-input-box:"=XX=","Avocado")
+
+[[Submit->Submit2]]
+
+]
+
+(else:)[
+That was not a valid input! I don't know what to do now...
+
+Please return to the previous passage, then come back here and follow the instructions!
+
+[[An Introduction to Macros]]
+
+]
+
+
+:: Submit2 [Adv-Cust] {"position":"1600,1800","size":"100,100"}
+Did you really type Avocado, or did the computer do it for you? If you tried to type something else, then you've experinced the ability to add a "forced input box". This kind of "input box" allows you to set a pre-defined message that will slowly spell out as the user presses the keyboard.
+
+Did you know you can also make dropdown menus?
+(dropdown: 2bind $input_drop," ", "Yes","No")
+
+[[Submit->Submit3]]
+
+
+
+:: Submit3 [Adv-Cust] {"position":"1600,2000","size":"100,100"}
+(if:$input_drop is "Yes")[
+Great! You clearly know a lot about Twine already!
+]
+(else-if:$input_drop is "No")[
+It's true! Using the input macro tool, you can also make dropdown menus!
+]
+(checkbox: 2bind $input_check,"Click here if you know about checkboxes")
+
+[[Submit->Submit4]]
+
+
+:: Submit4 [Adv-Cust] {"position":"1800,2000","size":"100,100"}
+(if:$input_check is true)[
+You are really a wiz at this! Keep up the good work!
+
+''Now, let's return to learning about macros:''
+
+[[An Introduction to Macros]]
+]
+(else:)[
+It's true, you can also make checkboxes! With all these forms of inputs, see what cool ideas you can implement!
+
+''Now, let's return to learning about macros:''
+
+[[An Introduction to Macros]]
+]
+
+
+:: Text Animations {"position":"1300,1000","size":"100,100"}
+Vivid language helps put extra emphasis on how a reader should feel while reading, and when supplimented with text animation, we can increase our effectiveness in communicating ideas and feelings.
+
+''Here are the text animation options provided to us:''
+
+(text-style:"blink")[Blink]
+
+(text-style:"fade-in-out")[Fade-In-Out]
+
+(text-style:"rumble")[Rumble]
+
+(text-style:"shudder")[Shudder]
+
+(text-style:"sway")[Sway]
+
+(text-style:"buoy")[Buoy]
+
+(text-style:"fidget")[Fidget]
+
+Try to think of ways you can use text animations to enhance your story!
+
+''Now, let's return to the previous passage:''
+
+[[Text Styles]]
+
+
+:: Text Styles {"position":"1000,800","size":"100,100"}
+As already shown in the past couple of passages, ''we can bold text to draw attention.''
+
+To do this, highlight the text you want to bold, ''go up to the tool bar within the passage window'' and select the icon that looks like:
+
+''B/~~S~~''
+
+This is the Styles menu. From here, you have a number of options immediately available, including:
+
+''Bold''
+
+//Italic//
+
+~~Strikethrough~~
+
+^^Superscript^^
+
+Here, there are a few things to notice:
+
+1. Next to each option, there is a keyboard command shown. You may press these buttons instead of using the menu to implement the desired affect.
+
+2. Certain text symbols surround your highlighted words after chooing a text style. You may directly type these symbols instead of using the menu.
+
+3. In the menu, there is an option to view more styles. Feel free to explore these options and test them as you see fit!
+
+However, one customization option we will explore is (text-style:"rumble")[Animations!]
+
+''Let's learn about text animations:''
+
+[[Text Animations]]
+
+''After, let's return to the previous passage:''
+
+[[Basic Text Customization]] 
+
+
+:: The Next Steps {"position":"1500,400","size":"100,100"}
+Congratulations! By this point, you have covered the basics of Twine text-editing and are already capable of creating simple interactive stories. 
+
+Of course, so far we have only covered the basics of customization, and still have yet to cover topics such as passage background color, images, audio/video, and custom-defined variables. All of these things allow you to truly personalize your story and provide a more enriching experience to the reader. 
+
+To do these things, we must dig deeper into the realm of HTLM, CSS, and JavaScript/Macros. Don't worry, it's not as scary as it sounds!
+
+Before we move on, there is something important about your stories I must cover.
+
+If you are using Twine through a web browser, your project should save automatically within your browser. ''It is important to note'', this project ''is not saved within the cloud!'' Instead, Twine is storing the files within your web browser's cache. If you clear your cookies/cache, ''you will likely lose your project!''
+
+To save your project as a file, click "Build" at the top of the screen. From here you have two options:
+
+1. Publish to File
+
+2. Export As Twee
+
+The Publish to File option will export your project in a finished state as an HTLM file. This will allow you to play through your project, but not edit it.
+
+The Export As Twee option will export your project as a Twee file, a custom file type used by Twine for saving projects. Importing a Twee file into Twine will allow you to edit the saved project.
+
+''Now, let's move on!''
+
+[[Advanced Customization]]
+
+''If you wish to return to text customization, click below:''
+
+[[Basic Text Customization]] 
+
+
+:: Value... [Adv-Cust] {"position":"1900,1400","size":"100,100"}
+A value is data that is stored within a variable. Variables are defined by the coder to hold values they want to use to affect the story at different points.
+
+For an example, click the checkbox below:
+
+(checkbox: 2bind $hook_click,"Click here")
+
+[[Let's see what happens]]
+
+
+
+
+:: What we have learned [Adv-Cust] {"position":"1900,600","size":"100,100"}
+Look at that! We have reached the end of our Twine adventure. So far, you have learned how to:
+
+[[Create passages]]
+
+Write text
+
+//Style the text//
+
+(text-style:"sway")[Even with animations]
+
+(text-colour:navy)[Add some color]
+
+(b4r:"dotted")+(b4r-colour:black)[Add a border]
+
+<img src="https://static.thenounproject.com/png/2413564-200.png" alt="addimage">
+
+Add an image
+
+Change background color
+
+And did we learn about macros?
+
+(force-input-box:"=XX=","Yes we did!")
+
+Everything we have covered can be put together to create countless different experiences! At the same time, we have only begun to scratch the surface as to what is possible with Twine! I encourage you to go out and learn all you can, use Twine to practice and experiment, and finally, return to this tutorial as needed to re-familiarize yourself with these concepts.
+
+Best of luck with whereever you may take this knowledge!
+
+''To return to the start of this tutorial, click below:''
+
+[[Introduction]] 
+
+
+:: StoryStylesheet [stylesheet]
+tw-story[tags~="Adv-Cust"] {
+	background-color: Yellow;
+  	color: Black;
+}
